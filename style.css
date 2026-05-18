@@ -1,0 +1,276 @@
+/* =========================================
+   1. FÜTÜRİSTİK CORE VARIABLES
+========================================= */
+:root {
+    --bg-dark: #050914;      /* Derin Uzay Siyahı */
+    --neon-cyan: #00f3ff;    /* Mavi/Camgöbeği */
+    --neon-purple: #bc13fe;  /* Mor */
+    --glass-bg: rgba(10, 14, 23, 0.65); /* Cam Efekti */
+    --glass-border: rgba(0, 243, 255, 0.3);
+    --text-main: #e6edf3;
+}
+
+body {
+    font-family: 'Space Grotesk', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    overflow-x: hidden;
+}
+
+/* Sayfa düzeni kaymalarını kesin olarak önleyen kurallar */
+section { width: 100vw; max-width: 100%; clear: both; display: block; }
+
+/* Canvas Arka Plan */
+#waveCanvas { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1; pointer-events: none; }
+
+/* =========================================
+   2. NAVBAR
+========================================= */
+.brutal-nav {
+    background-color: rgba(5, 9, 20, 0.8) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--glass-border);
+    padding: 15px 0;
+    transition: all 0.3s ease;
+}
+.brutal-nav .nav-link { text-transform: uppercase; color: var(--text-main) !important; transition: 0.3s; }
+.brutal-nav .nav-link:hover, .brutal-nav .nav-link.active-link { color: var(--neon-cyan) !important; text-shadow: 0 0 8px var(--neon-cyan); }
+.brutal-brand { color: var(--neon-cyan) !important; text-shadow: 0 0 10px rgba(0, 243, 255, 0.5); }
+
+/* =========================================
+   3. NEON BUTONLAR & İNPUTLAR
+========================================= */
+.brutal-btn-primary, .brutal-btn-secondary {
+    background-color: transparent;
+    color: var(--neon-cyan) !important;
+    border: 1px solid var(--neon-cyan);
+    padding: 12px 24px;
+    font-weight: 600;
+    text-transform: uppercase;
+    display: inline-block;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.1) inset, 0 0 10px rgba(0, 243, 255, 0.2);
+    transition: all 0.3s ease;
+    clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+.brutal-btn-primary:hover, .brutal-btn-secondary:hover {
+    background-color: rgba(0, 243, 255, 0.1);
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.4) inset, 0 0 20px rgba(0, 243, 255, 0.6);
+    color: #fff !important; transform: translateY(-2px);
+}
+.brutal-btn-secondary { border-color: var(--neon-purple); color: var(--neon-purple) !important; box-shadow: 0 0 10px rgba(188, 19, 254, 0.1) inset, 0 0 10px rgba(188, 19, 254, 0.2); }
+.brutal-btn-secondary:hover { background-color: rgba(188, 19, 254, 0.1); box-shadow: 0 0 20px rgba(188, 19, 254, 0.4) inset, 0 0 20px rgba(188, 19, 254, 0.6); }
+
+/* Form İnputları (Contact Sayfası İçin) */
+.brutal-input {
+    background: rgba(10, 14, 23, 0.6) !important;
+    border: 1px solid var(--glass-border) !important;
+    color: #fff !important;
+    border-radius: 4px !important;
+    padding: 15px;
+    box-shadow: none !important;
+    transition: all 0.3s ease;
+}
+.brutal-input:focus { border-color: var(--neon-cyan) !important; box-shadow: 0 0 15px rgba(0, 243, 255, 0.3) !important; outline: none; }
+.brutal-input::placeholder { color: rgba(255, 255, 255, 0.3) !important; }
+
+/* =========================================
+   4. GLASSMORPHISM KUTULAR
+========================================= */
+.brutal-box, .bg-white, .bg-yellow, .bg-dark, .bg-light {
+    background-color: var(--glass-bg) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border) !important;
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.05);
+    color: var(--text-main) !important;
+    border-radius: 8px;
+}
+.text-dark { color: var(--text-main) !important; }
+.text-yellow { color: var(--neon-cyan) !important; }
+.border-dark { border-color: var(--glass-border) !important; }
+
+/* Altıgen Etiketler */
+.brutal-tag { background: transparent; border: 1px solid var(--neon-cyan); color: var(--neon-cyan); padding: 6px 15px; font-size: 0.85rem; letter-spacing: 1px; clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px); }
+
+/* =========================================
+   5. PORTFOLIO PROJE KARTLARI
+========================================= */
+.brutal-card { background: var(--glass-bg); border: 1px solid var(--glass-border); box-shadow: 0 0 15px rgba(0, 243, 255, 0.05); transition: all 0.3s ease; cursor: pointer; backdrop-filter: blur(10px); border-radius: 8px; overflow: hidden; }
+.brutal-card:hover { transform: translateY(-10px); border-color: var(--neon-cyan); box-shadow: 0 0 25px rgba(0, 243, 255, 0.3); }
+.brutal-card-img { height: 250px; position: relative; overflow: hidden; border-bottom: 1px solid var(--glass-border); display: flex; align-items: center; justify-content: center; background-color: #000; }
+.brutal-overlay { position: absolute; inset: 0; background: rgba(0, 243, 255, 0.2); backdrop-filter: blur(3px); color: #fff; display: flex; align-items: center; justify-content: center; opacity: 0; transition: 0.3s; text-shadow: 0 0 10px var(--neon-cyan); }
+.brutal-card:hover .brutal-overlay { opacity: 1; }
+
+/* =========================================
+   6. KAYAN YAZI (TICKER)
+========================================= */
+.ticker-wrap { background: rgba(5, 9, 20, 0.5); border-top: 1px solid var(--neon-purple); border-bottom: 1px solid var(--neon-purple); box-shadow: 0 0 15px rgba(188, 19, 254, 0.2); width: 100%; overflow: hidden; white-space: nowrap; }
+.ticker { display: inline-block; white-space: nowrap; animation: ticker-scroll 25s linear infinite; }
+.ticker-item { font-size: 1.5rem; font-weight: 800; margin: 0 30px; display: inline-block; letter-spacing: 2px;}
+.ticker-item i { color: var(--neon-purple) !important; text-shadow: 0 0 8px var(--neon-purple); }
+@keyframes ticker-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+/* =========================================
+   7. MODAL (Detay Penceresi)
+========================================= */
+.brutal-modal { background: rgba(5, 9, 20, 0.95) !important; border: 1px solid var(--neon-cyan) !important; box-shadow: 0 0 40px rgba(0, 243, 255, 0.2) !important; backdrop-filter: blur(20px); border-radius: 12px; overflow: hidden;}
+.brutal-close { background-color: transparent !important; border: 1px solid var(--neon-cyan) !important; filter: invert(1) sepia(1) saturate(5) hue-rotate(175deg); border-radius: 50%; opacity: 0.8;}
+
+/* =========================================
+   8. HERO GÖRSELLER VE DOĞAL MOBİL UYUM
+========================================= */
+body { background-color: #050914 !important; }
+
+.neon-cyan-text { color: #00f3ff; text-shadow: 0 0 15px rgba(0,243,255,0.6); }
+.neon-purple-underline { color: #bc13fe; border-bottom: 2px solid #bc13fe; }
+.neon-cyan-underline { color: #00f3ff; border-bottom: 2px solid #00f3ff; }
+
+.visual-container { height: 450px; max-width: 900px; }
+
+.hex-card {
+    position: absolute;
+    width: 180px; height: 200px;
+    background: rgba(5, 9, 20, 0.6);
+    backdrop-filter: blur(6px);
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 15px;
+    box-shadow: inset 0 0 0 2px rgba(0, 243, 255, 0.4), 0 0 20px rgba(0, 243, 255, 0.1);
+    transition: 0.3s; z-index: 10;
+}
+
+.hex-card:hover {
+    box-shadow: inset 0 0 0 2px #00f3ff, 0 0 30px rgba(0, 243, 255, 0.5);
+    transform: scale(1.05); z-index: 20; background: rgba(5, 9, 20, 0.9);
+}
+
+/* PC Pozisyonları */
+.hex-1 { left: 0%; top: 10%; animation: float 6s infinite ease-in-out; }
+.hex-2 { left: 15%; bottom: 0%; animation: float 7s infinite ease-in-out reverse; }
+.hex-3 { right: 0%; top: 15%; animation: float 6.5s infinite ease-in-out; }
+.hex-4 { right: 15%; bottom: 5%; animation: float 7.5s infinite ease-in-out reverse; }
+
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+
+/* MOBİL (Telefonlarda doğal küçülme, bozmadan) */
+@media (max-width: 768px) {
+    .hero-title { font-size: 2rem !important; }
+    .hero-subtitle { font-size: 1.1rem !important; }
+    .visual-container { height: 350px; max-width: 100%; overflow: hidden; margin-top: 10px !important;}
+    
+    .hex-card { width: 120px; height: 135px; padding: 8px; }
+    .hex-card h6 { font-size: 0.7rem !important; }
+    .hex-card i { font-size: 1.5rem !important; }
+    
+    /* Mobilde içe doğru toplansınlar (Ekrana sığsın) */
+    .hex-1 { left: -2%; top: 5%; }
+    .hex-2 { left: 5%; bottom: 5%; }
+    .hex-3 { right: -2%; top: 10%; }
+    .hex-4 { right: 5%; bottom: 0%; }
+}
+
+/* =========================================
+   10. FÜTÜRİSTİK FOOTER
+========================================= */
+.footer-glass {
+    background: rgba(5, 9, 20, 0.4);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(0, 243, 255, 0.15);
+    box-shadow: 0 -5px 25px rgba(0, 243, 255, 0.05);
+    width: 100%;
+}
+
+.neon-social-link {
+    color: rgba(0, 243, 255, 0.7);
+    font-size: 1.5rem;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: inline-block;
+}
+
+.neon-social-link:hover {
+    color: #fff;
+    text-shadow: 0 0 15px #00f3ff, 0 0 30px #00f3ff;
+    transform: translateY(-4px) scale(1.1);
+}
+
+/* =========================================
+   11. YENİ ÜST BİLGİ (HEADER/NAVBAR) TEMA
+========================================= */
+/* Navbar'ın kendisi */
+.futuristic-nav {
+    background: rgba(5, 9, 20, 0.6) !important; /* Çok hafif cam efekti */
+    backdrop-filter: blur(12px);
+    padding: 20px 0;
+    border: none !important; /* Eski alt çizgiyi kaldırdık */
+    transition: all 0.4s ease;
+}
+
+/* Harf aralığı */
+.tracking-widest {
+    letter-spacing: 2px;
+}
+
+/* Merkez Menü Linkleri */
+.nav-glow {
+    color: rgba(255, 255, 255, 0.6) !important;
+    font-size: 0.95rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    position: relative;
+    padding: 5px 10px !important;
+    transition: all 0.3s ease;
+}
+
+.nav-glow:hover {
+    color: #fff !important;
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+/* Aktif Sayfa Göstergesi (Resimdeki alt çizgi) */
+.nav-glow.active {
+    color: #fff !important;
+}
+
+.nav-glow.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 2px;
+    background: #00f3ff;
+    box-shadow: 0 0 10px #00f3ff;
+    border-radius: 2px;
+}
+
+/* Sağdaki İnce Çerçeveli Buton (Resimdeki Resume stili) */
+.btn-outline-neon {
+    color: #e6edf3;
+    border: 1px solid rgba(0, 243, 255, 0.3);
+    padding: 8px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+    background: transparent;
+}
+
+.btn-outline-neon:hover {
+    border-color: #00f3ff;
+    color: #00f3ff;
+    box-shadow: inset 0 0 15px rgba(0, 243, 255, 0.1), 0 0 15px rgba(0, 243, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+/* SADECE MOBİLDE YAZILARI İYİCE KÜÇÜLTMEK İÇİN */
+            .hex-card h6 { 
+                font-size: 0.65rem !important; 
+                text-align: center; 
+                margin-bottom: 5px !important; 
+            }
+            .hex-card .opacity-75, .hex-card .opacity-75 span { 
+                font-size: 0.55rem !important; 
+            }

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bünyamin Karan | Full-Stack Developer</title>
+    
+    <link rel="icon" type="image/png" href="BK LOGO.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #050914 !important; color: #e6edf3; overflow-x: hidden;">
+
+    <canvas id="waveCanvas" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -2;"></canvas>
+
+    <nav class="navbar navbar-expand-lg fixed-top futuristic-nav">
+        <div class="container-fluid px-4 px-lg-5">
+            
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="images/BK LOGO BEYAZ.png" alt="Logo" style="height: 55px; width: auto; display: inline-block; vertical-align: middle;">
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list fs-2 neon-cyan-text"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                
+                <ul class="navbar-nav mx-auto gap-3 gap-lg-4 mt-3 mt-lg-0 text-center">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link nav-glow active">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projeler.html" class="nav-link nav-glow">Projeler</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="hakkimda.html" class="nav-link nav-glow">Hakkımda</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex justify-content-center mt-4 mt-lg-0">
+                    <a href="contact.html" class="btn-outline-neon">İLETİŞİM</a>
+                </div>
+                
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="d-flex flex-column align-items-center justify-content-center position-relative w-100" style="min-height: 100vh; padding-top: 100px; overflow: hidden; z-index: 1;">
+        
+        <div class="container text-center position-relative" style="z-index: 5;">
+            <h1 id="typewriter-index" class="display-3 fw-bolder mb-3 text-uppercase hero-title" style="letter-spacing: 2px;"></h1>
+            
+            <p id="subtitle-index" class="fs-4 text-white opacity-75 mb-4 font-monospace hero-subtitle" style="opacity: 0; transition: opacity 1s ease;">
+                Modern teknolojilerle dinamik ve ölçeklenebilir sistemler inşa ediyorum.
+            </p>
+        </div>
+
+        <div class="visual-container position-relative mx-auto w-100 mt-4">
+            
+            <canvas id="networkCanvas" class="position-absolute top-50 start-50 translate-middle w-100 h-100"></canvas>
+
+            <div class="hex-card hex-1 text-start">
+                <h6 class="fw-bold mb-2 border-bottom pb-1 neon-cyan-text w-100">Developer Info</h6>
+                <div class="d-flex justify-content-between align-items-center text-light opacity-75 w-100 mb-1">
+                    <span>Ünvan</span> <span style="color:#00f3ff;">Jr. Developer</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center text-light opacity-75 w-100 mb-1">
+                    <span>Eğitim</span> <span style="color:#00f3ff;">Bilgisayar Prog.</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center text-light opacity-75 w-100">
+                    <span>Odak</span> <span style="color:#00f3ff;">Web & Mobil UI</span>
+                </div>
+            </div>
+
+            <div class="hex-card hex-2">
+                <div class="d-flex align-items-center justify-content-center gap-3 w-100 h-100 py-2">
+                    <div class="text-center" title="JavaScript">
+                        <i class="bi bi-filetype-js fs-1" style="color: #F7DF1E; text-shadow: 0 0 10px rgba(247,223,30,0.5);"></i>
+                    </div>
+                    <div class="text-center" title="HTML & CSS">
+                        <i class="bi bi-file-earmark-code-fill fs-1" style="color: #E34F26; text-shadow: 0 0 10px rgba(227,79,38,0.5);"></i>
+                    </div>
+                    <div class="text-center" title="UI/UX & Figma">
+                        <i class="bi bi-palette-fill fs-1" style="color: #00f3ff; text-shadow: 0 0 10px rgba(0,243,255,0.5);"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hex-card hex-3">
+                <div class="d-flex align-items-center justify-content-center gap-3 w-100 h-100 py-2">
+                    <div class="text-center" title="C# & Backend">
+                        <i class="bi bi-braces fs-1" style="color: #9b4dca; text-shadow: 0 0 10px rgba(155,77,202,0.6);"></i>
+                    </div>
+                    <div class="text-center" title="SQL Server">
+                        <i class="bi bi-database-fill fs-1" style="color: #00f3ff; text-shadow: 0 0 10px rgba(0,243,255,0.5);"></i>
+                    </div>
+                    <div class="text-center" title="Firebase">
+                        <i class="bi bi-fire fs-1" style="color: #FFCA28; text-shadow: 0 0 10px rgba(255,202,40,0.5);"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hex-card hex-4 text-start">
+                <h6 class="fw-bold mb-2 border-bottom pb-1 neon-cyan-text w-100">Core Stack</h6>
+                <div class="d-flex justify-content-between align-items-center text-light opacity-75 w-100 mb-1">
+                    <span>Backend</span> <span style="color:#00f3ff;">C# & Firebase</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center text-light opacity-75 w-100 mb-1">
+                    <span>Frontend</span> <span style="color:#00f3ff;">JS(ES6+) & B5</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center text-light opacity-75 w-100">
+                    <span>Veritabanı</span> <span style="color:#00f3ff;">SQL Server</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    
+    <footer class="footer-glass mt-auto py-4 position-relative" style="z-index: 5;">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-4">
+                
+                <!-- Sol Kısım: Telif Hakkı -->
+                <span class="fs-6 fw-bold text-uppercase" style="color: rgba(255,255,255,0.6); letter-spacing: 1.5px;">
+                    © 2026 BÜNYAMİN KARAN.
+                </span>
+
+                <!-- Orta Kısım: CV İndirme Butonu (Footer'a özel biraz daha kompakt) -->
+                <a href="Bunyamin_Karan_Junior_Developer_CV.pdf" download="Bunyamin_Karan_Junior_Developer_CV.pdf" class="brutal-btn-primary text-decoration-none" style="padding: 8px 20px; font-size: 0.9rem;">
+                    <i class="bi bi-file-earmark-pdf-fill me-2"></i> CV'Mİ İNDİR
+                </a>
+
+                <!-- Sağ Kısım: Sosyal Medya İkonları -->
+                <div class="d-flex gap-4">
+                    <a href="https://linkedin.com/in/bünyamin-karan-a95284372" target="_blank" class="neon-social-link">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/bnymkrn" target="_blank" class="neon-social-link">
+                        <i class="bi bi-github"></i>
+                    </a>
+                    <a href="https://instagram.com/karann.codes" target="_blank" class="neon-social-link">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            
+            // --- 1. SİBER DNA DALGALARI (Arka Plan) ---
+            const wCanvas = document.getElementById('waveCanvas');
+            const wCtx = wCanvas.getContext('2d');
+            let w, h, time = 0;
+
+            function resizeW() { w = wCanvas.width = window.innerWidth; h = wCanvas.height = window.innerHeight; }
+            window.addEventListener('resize', resizeW); resizeW();
+
+            function drawW() {
+                wCtx.fillStyle = '#050914'; wCtx.fillRect(0, 0, w, h);
+                wCtx.lineWidth = 1.5;
+                const cy = h * 0.6;
+
+                for(let i=0; i<3; i++) {
+                    wCtx.beginPath();
+                    wCtx.strokeStyle = i===0 ? 'rgba(0,243,255,0.5)' : (i===1 ? 'rgba(188,19,254,0.5)' : 'rgba(0,243,255,0.1)');
+                    for(let x=0; x<w; x+=10) {
+                        let y = cy + Math.sin(x * 0.004 + time + (i * Math.PI / 1.5)) * 70;
+                        if(x===0) wCtx.moveTo(x, y); else wCtx.lineTo(x, y);
+                    }
+                    wCtx.stroke();
+                }
+                time += 0.02; requestAnimationFrame(drawW);
+            }
+            drawW();
+
+            // --- 2. MERKEZDEKİ PARLAYAN VERİ AĞI ---
+            const nCanvas = document.getElementById('networkCanvas');
+            const nCtx = nCanvas.getContext('2d');
+            let nw, nh; const nodes = [];
+
+            function resizeN() { nw = nCanvas.width = nCanvas.parentElement.offsetWidth; nh = nCanvas.height = nCanvas.parentElement.offsetHeight; }
+            window.addEventListener('resize', resizeN); setTimeout(resizeN, 100);
+
+            for(let i=0; i<60; i++) {
+                nodes.push({
+                    angle: Math.random() * Math.PI * 2,
+                    radius: Math.random() * 110,
+                    speed: Math.random() * 0.02 + 0.005,
+                    color: Math.random() > 0.4 ? '#00f3ff' : '#bc13fe',
+                    size: Math.random() * 2 + 1
+                });
+            }
+
+            function drawN() {
+                nCtx.clearRect(0, 0, nw, nh);
+                let cx = nw / 2, cy = nh / 2;
+
+                nodes.forEach(n => {
+                    n.angle += n.speed;
+                    let nx = cx + Math.cos(n.angle) * n.radius;
+                    let ny = cy + Math.sin(n.angle) * n.radius;
+
+                    nCtx.beginPath(); nCtx.arc(nx, ny, n.size, 0, Math.PI * 2);
+                    nCtx.fillStyle = n.color; nCtx.shadowBlur = 10; nCtx.shadowColor = n.color; nCtx.fill();
+                });
+
+                for(let i=0; i<nodes.length; i++) {
+                    for(let j=i+1; j<nodes.length; j++) {
+                        let n1 = nodes[i], n2 = nodes[j];
+                        let nx1 = cx + Math.cos(n1.angle)*n1.radius, ny1 = cy + Math.sin(n1.angle)*n1.radius;
+                        let nx2 = cx + Math.cos(n2.angle)*n2.radius, ny2 = cy + Math.sin(n2.angle)*n2.radius;
+                        
+                        let dist = Math.hypot(nx1 - nx2, ny1 - ny2);
+                        if(dist < 45) {
+                            nCtx.beginPath(); nCtx.moveTo(nx1, ny1); nCtx.lineTo(nx2, ny2);
+                            nCtx.strokeStyle = `rgba(0,243,255,${1 - dist/45})`; nCtx.lineWidth = 0.5; nCtx.stroke();
+                        }
+                    }
+                }
+
+                nCtx.font = "12px monospace"; nCtx.fillStyle = "rgba(0,243,255,0.7)"; nCtx.shadowBlur = 0;
+                nCtx.fillText("const sys = init();", cx - 60, cy - 130);
+                nCtx.fillText("{ data: active }", cx - 50, cy + 140);
+                
+                requestAnimationFrame(drawN);
+            }
+            drawN();
+        });
+    </script>
+
+    <style>
+        .typewriter-cursor::after { 
+            content: '_'; 
+            animation: blink 0.8s step-start infinite; 
+            margin-left: 5px; 
+        }
+        @keyframes blink { 50% { opacity: 0; } }
+    </style>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const titleEl = document.getElementById("typewriter-index");
+            const subtitleEl = document.getElementById("subtitle-index");
+            
+            if(titleEl) {
+                titleEl.innerHTML = '<span class="text-white opacity-75" style="font-size: 0.6em;" id="line1"></span><br><span class="neon-cyan-text" id="line2"></span><span class="typewriter-cursor" style="color: #00f3ff;"></span>';
+                
+                const s1 = document.getElementById('line1');
+                const s2 = document.getElementById('line2');
+                const cursor = titleEl.querySelector('.typewriter-cursor');
+                
+                const t1 = "FULL-STACK DEVELOPER";
+                const t2 = "BÜNYAMİN KARAN";
+                let i = 0, j = 0;
+                
+                function typeLine1() { 
+                    if(i < t1.length) { 
+                        s1.textContent += t1.charAt(i++); 
+                        setTimeout(typeLine1, 60); 
+                    } else {
+                        setTimeout(typeLine2, 300);
+                    }
+                }
+                
+                function typeLine2() { 
+                    if(j < t2.length) { 
+                        s2.textContent += t2.charAt(j++); 
+                        setTimeout(typeLine2, 60); 
+                    } else {
+                        setTimeout(() => {
+                            cursor.style.display = 'none';
+                            if(subtitleEl) subtitleEl.style.opacity = '1';
+                        }, 1500);
+                    }
+                }
+                
+                setTimeout(typeLine1, 500);
+            }
+        });
+    </script>
+</body>
+</html>

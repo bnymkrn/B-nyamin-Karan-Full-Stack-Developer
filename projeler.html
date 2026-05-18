@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeler | Bünyamin Karan</title>
+    <link rel="icon" type="image/png" href="BK LOGO.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <canvas id="waveCanvas" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -2;"></canvas>
+
+    <nav class="navbar navbar-expand-lg fixed-top futuristic-nav">
+        <div class="container-fluid px-4 px-lg-5">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="images/BK LOGO BEYAZ.png" alt="Logo" style="height: 55px; width: auto; display: inline-block; vertical-align: middle;">
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list fs-2 neon-cyan-text"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-3 gap-lg-4 mt-3 mt-lg-0 text-center">
+                    <li class="nav-item"><a href="index.html" class="nav-link nav-glow">Ana Sayfa</a></li>
+                    <li class="nav-item"><a href="projeler.html" class="nav-link nav-glow active">Projeler</a></li>
+                    <li class="nav-item"><a href="hakkimda.html" class="nav-link nav-glow">Hakkımda</a></li>
+                </ul>
+                <div class="d-flex justify-content-center mt-4 mt-lg-0">
+                    <a href="contact.html" class="btn-outline-neon">İLETİŞİM</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="projeler" class="container position-relative flex-grow-1" style="padding-top: 150px; padding-bottom: 80px; z-index: 5;">
+        
+        <div class="text-start w-100 mb-5 pb-4 border-bottom" style="border-color: rgba(0,243,255,0.1) !important;">
+            <h1 id="typewriter-title" class="display-3 fw-bolder mb-3 text-uppercase hero-title neon-cyan-text" style="letter-spacing: 2px;"></h1>
+        </div>
+        <div class="row g-5" id="projects-container">
+            <div class="col-12 text-center py-5">
+                <h3 class="fw-bolder text-uppercase" style="color: #00f3ff;"><i class="bi bi-cpu me-2" style="animation: spin 2s linear infinite;"></i>Veriler Çekiliyor...</h3>
+            </div>
+        </div>
+    </section>
+
+    <div id="modals-container"></div>
+
+    <footer class="footer-glass mt-auto py-4 position-relative" style="z-index: 5;">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-4">
+                
+                <!-- Sol Kısım: Telif Hakkı -->
+                <span class="fs-6 fw-bold text-uppercase" style="color: rgba(255,255,255,0.6); letter-spacing: 1.5px;">
+                    © 2026 BÜNYAMİN KARAN.
+                </span>
+
+                <!-- Orta Kısım: CV İndirme Butonu (Footer'a özel biraz daha kompakt) -->
+                <a href="Bunyamin_Karan_Junior_Developer_CV.pdf" download="Bunyamin_Karan_Junior_Developer_CV.pdf" class="brutal-btn-primary text-decoration-none" style="padding: 8px 20px; font-size: 0.9rem;">
+                    <i class="bi bi-file-earmark-pdf-fill me-2"></i> CV'Mİ İNDİR
+                </a>
+
+                <!-- Sağ Kısım: Sosyal Medya İkonları -->
+                <div class="d-flex gap-4">
+                    <a href="https://linkedin.com/in/bünyamin-karan-a95284372" target="_blank" class="neon-social-link">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/bnymkrn" target="_blank" class="neon-social-link">
+                        <i class="bi bi-github"></i>
+                    </a>
+                    <a href="https://instagram.com/karann.codes" target="_blank" class="neon-social-link">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="portfolio.js"></script>
+    <script src="wave-script.js"></script>
+
+    <style>
+        .typewriter-cursor::after {
+            content: '_';
+            animation: blink 0.8s step-start infinite;
+            margin-left: 5px;
+        }
+        @keyframes blink { 50% { opacity: 0; } }
+    </style>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const titleElement = document.getElementById("typewriter-title");
+            if(titleElement) {
+                const textToType = "PROJELER";
+                titleElement.innerHTML = '<span class="typed-text"></span><span class="typewriter-cursor"></span>';
+                const textSpan = titleElement.querySelector('.typed-text');
+                const cursorSpan = titleElement.querySelector('.typewriter-cursor');
+                
+                let i = 0;
+                function typeWriter() {
+                    if (i < textToType.length) {
+                        textSpan.textContent += textToType.charAt(i);
+                        i++;
+                        // Yazma hızı: 80 milisaniye
+                        setTimeout(typeWriter, 80); 
+                    } else {
+                        // Yazı bittikten 2 saniye sonra yanıp sönen imleci tamamen gizle
+                        setTimeout(() => {
+                            cursorSpan.style.display = 'none';
+                        }, 2000);
+                    }
+                }
+                
+                // Sayfa açıldıktan yarım saniye sonra yazmaya başlasın (daha havalı durur)
+                setTimeout(typeWriter, 500);
+            }
+        });
+    </script>
+</body>
+</html>

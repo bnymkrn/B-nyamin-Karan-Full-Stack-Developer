@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakkımda | Bünyamin Karan</title>
+    <link rel="icon" type="image/png" href="BK LOGO.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100" style="background-color: #050914 !important;">
+    
+    <canvas id="waveCanvas" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -2;"></canvas>
+
+    <nav class="navbar navbar-expand-lg fixed-top futuristic-nav">
+        <div class="container-fluid px-4 px-lg-5">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="images/BK LOGO BEYAZ.png" alt="Logo" style="height: 55px; width: auto; display: inline-block; vertical-align: middle;">
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list fs-2 neon-cyan-text"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-3 gap-lg-4 mt-3 mt-lg-0 text-center">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link nav-glow">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projeler.html" class="nav-link nav-glow">Projeler</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="hakkimda.html" class="nav-link nav-glow active">Hakkımda</a>
+                    </li>
+                </ul>
+                <div class="d-flex justify-content-center mt-4 mt-lg-0">
+                    <a href="contact.html" class="btn-outline-neon">İLETİŞİM</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container position-relative flex-grow-1" style="padding-top: 150px; padding-bottom: 80px; z-index: 5;">
+        
+        <div class="text-start w-100 mb-5 pb-4 border-bottom" style="border-color: rgba(0,243,255,0.1) !important;">
+            <h1 id="typewriter-hakkimda-final" class="display-3 fw-bolder mb-3 text-uppercase hero-title neon-cyan-text" style="letter-spacing: 2px;"></h1>
+        </div>
+
+        <div class="row g-5 align-items-start">
+            
+            <div class="col-lg-8 d-flex flex-column gap-4">
+                
+                <div class="p-4 p-md-5 rounded" style="background: rgba(10,14,23,0.7); backdrop-filter: blur(10px); border: 1px solid rgba(0,243,255,0.2); box-shadow: inset 0 0 15px rgba(0,243,255,0.05);">
+                    <p class="fs-5 fw-light lh-base mb-0 text-light opacity-75">
+                        Teknoloji dünyasına olan tutkum, <span class="neon-cyan-text fw-bold">Tokat Gaziosmanpaşa Üniversitesi</span> Bilgisayar Programcılığı bölümünde aldığım eğitimle profesyonel bir zemine oturdu. Yazılım geliştirme sürecini sadece kod yazmaktan ibaret görmeyen; tasarım, kullanıcı deneyimi ve performans optimizasyonunu bir bütün olarak ele alan çözüm odaklı bir geliştiriciyim.
+                    </p>
+                </div>
+
+                <div class="p-4 p-md-5 rounded" style="background: rgba(10,14,23,0.7); backdrop-filter: blur(10px); border: 1px solid rgba(188,19,254,0.3); box-shadow: inset 0 0 20px rgba(188,19,254,0.1);">
+                    <h2 class="display-6 fw-bolder mb-4 text-uppercase border-bottom pb-2" style="border-color: rgba(188,19,254,0.3) !important; color: #bc13fe; text-shadow: 0 0 10px rgba(188,19,254,0.4);">Bakış Açım</h2>
+                    <p class="fs-5 fw-light lh-base mb-4 text-light opacity-75">
+                        <strong class="text-white">Profesyonel yazılım geliştirme süreçlerim,</strong> bir fikrin taslak aşamasından son kullanıcıya ulaşan koda kadar olan tüm yaşam döngüsünü deneyimlememi sağladı. Bu süreçte edindiğim disiplini, geliştirdiğim mobil uygulamalara ve kurumsal web çözümlerine aktarıyorum.
+                    </p>
+                    <div class="p-4 mt-4 rounded" style="background: rgba(188,19,254,0.05); border-left: 4px solid #bc13fe;">
+                        <p class="fs-6 fw-medium text-white lh-sm mb-0 fst-italic">
+                            "Sadece çalışan değil, aynı zamanda performanslı ve ölçeklenebilir sistemler kurmayı hedefleyen bir yazılım tutkunu olarak, her yeni projede sınırları zorlamaya ve öğrenmeye devam ediyorum."
+                        </p>
+                    </div>
+                </div>
+
+                <div class="p-4 rounded d-flex flex-column" style="background: rgba(10,14,23,0.7); backdrop-filter: blur(10px); border: 1px solid rgba(0,243,255,0.2);">
+                    <h2 class="display-6 fw-bolder border-bottom pb-3 mb-4 text-uppercase" style="border-color: rgba(0,243,255,0.3) !important; color: #00f3ff; text-shadow: 0 0 10px rgba(0,243,255,0.3);">Neler Yapıyorum?</h2>
+                    <p class="fs-5 fw-light lh-base mb-4 text-light opacity-75">
+                        Modern web ve mobil teknolojilerine odaklanarak; fonksiyonel projeler üretiyor ve verimli veri yönetimi sağlıyorum.
+                    </p>
+                    <div class="d-flex flex-column gap-4 mt-auto">
+                        <div>
+                            <h4 class="fw-bolder mb-3 fs-5 text-uppercase text-white">Frontend & Mobil</h4>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="brutal-tag" style="background: transparent; border: 1px solid #00f3ff; color: #00f3ff; padding: 6px 15px;">JAVASCRIPT (ES6+)</span>
+                                <span class="brutal-tag" style="background: transparent; border: 1px solid #00f3ff; color: #00f3ff; padding: 6px 15px;">HTML5 / CSS3</span>
+                                <span class="brutal-tag" style="background: transparent; border: 1px solid #bc13fe; color: #bc13fe; padding: 6px 15px;">FLUTTER</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="fw-bolder mb-3 fs-5 text-uppercase text-white">Backend & Veritabanı</h4>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="brutal-tag" style="background: transparent; border: 1px solid #FFCA28; color: #FFCA28; padding: 6px 15px;">C#</span>
+                                <span class="brutal-tag" style="background: transparent; border: 1px solid #FFCA28; color: #FFCA28; padding: 6px 15px;">SQL SERVER</span>
+                                <span class="brutal-tag" style="background: transparent; border: 1px solid #FFCA28; color: #FFCA28; padding: 6px 15px;">FIREBASE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 text-center mt-5 mt-lg-0">
+                <div class="p-2 d-inline-block position-relative" style="background: rgba(10,14,23,0.6); backdrop-filter: blur(5px); border: 1px solid rgba(0,243,255,0.5); box-shadow: 0 0 20px rgba(0,243,255,0.2); transform: rotate(3deg); border-radius: 8px; transition: 0.3s;" onmouseover="this.style.transform='rotate(0deg) scale(1.05)';" onmouseout="this.style.transform='rotate(3deg) scale(1)';">
+                    <img src="https://github.com/bnymkrn/portfolio-media/blob/main/bnym.jpeg?raw=true" alt="Bünyamin Karan" class="img-fluid rounded" style="max-height: 280px; width: auto; object-fit: cover;">
+                </div>
+                
+                <div class="mt-5 d-flex flex-column gap-3 align-items-center w-100">
+                    <span class="d-inline-block fw-bold px-3 py-2" style="background: rgba(0,243,255,0.1); border: 1px solid #00f3ff; color: #00f3ff; border-radius: 4px;">JUNIOR FULL-STACK DEVELOPER</span>
+                    
+                    <!-- Hakkımda Sayfası CV İndirme Butonu -->
+                    <a href="Bunyamin_Karan_Junior_Developer_CV.pdf" download="Bunyamin_Karan_Junior_Developer_CV.pdf" class="btn-outline-neon text-decoration-none mt-2 w-75">
+                        <i class="bi bi-download me-2"></i> CV'Mİ İNDİR
+                    </a>
+                </div>
+            </div>
+
+            
+
+        </div>
+    </section>
+
+    <footer class="footer-glass mt-auto py-4 position-relative" style="z-index: 5;">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-between">
+                <span class="fs-6 fw-bold text-uppercase" style="color: rgba(255,255,255,0.6); letter-spacing: 1.5px;">© 2026 BÜNYAMİN KARAN.</span>
+                <div class="d-flex gap-4 mt-3 mt-md-0">
+                    <a href="https://linkedin.com/in/bünyamin-karan-a95284372" target="_blank" class="neon-social-link"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://github.com/bnymkrn" target="_blank" class="neon-social-link"><i class="bi bi-github"></i></a>
+                    <a href="https://instagram.com/karann.codes" target="_blank" class="neon-social-link">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="wave-script.js"></script>
+    
+    <style>
+        .typewriter-cursor::after { 
+            content: '_'; 
+            animation: blink 0.8s step-start infinite; 
+            color: inherit; /* Yazı ne renkse alt tire de tam olarak o renk olur! */
+            margin-left: 5px; 
+        }
+        @keyframes blink { 50% { opacity: 0; } }
+    </style>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const titleEl = document.getElementById("typewriter-hakkimda-final");
+            
+            if(titleEl) {
+                // Tek satırlık span yapısı
+                titleEl.innerHTML = '<span class="typed-text"></span><span class="typewriter-cursor"></span>';
+                
+                const textSpan = titleEl.querySelector('.typed-text');
+                const cursor = titleEl.querySelector('.typewriter-cursor');
+                
+                const text = "HAKKIMDA";
+                let i = 0;
+                
+                function typeText() { 
+                    if(i < text.length) { 
+                        textSpan.textContent += text.charAt(i++); 
+                        setTimeout(typeText, 80); // Yazma hızı
+                    } else {
+                        // Yazı bittikten 2 saniye sonra imleci gizle
+                        setTimeout(() => {
+                            cursor.style.display = 'none';
+                        }, 2000);
+                    }
+                }
+                
+                // Sayfa açıldıktan yarım saniye sonra sistemi başlat
+                setTimeout(typeText, 500);
+            }
+        });
+    </script>
+</body>
+</html>

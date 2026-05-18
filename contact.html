@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | Bünyamin Karan</title>
+    <link rel="icon" type="image/png" href="BK LOGO.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    
+    <canvas id="waveCanvas"></canvas>
+
+    <nav class="navbar navbar-expand-lg fixed-top futuristic-nav">
+        <div class="container-fluid px-4 px-lg-5">
+            
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="images/BK LOGO BEYAZ.png" alt="Logo" style="height: 55px; width: auto; display: inline-block; vertical-align: middle;">
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list fs-2 neon-cyan-text"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                
+                <ul class="navbar-nav mx-auto gap-3 gap-lg-4 mt-3 mt-lg-0 text-center">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link nav-glow active">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projeler.html" class="nav-link nav-glow">Projeler</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="hakkimda.html" class="nav-link nav-glow">Hakkımda</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex justify-content-center mt-4 mt-lg-0">
+                    <a href="contact.html" class="btn-outline-neon">İLETİŞİM</a>
+                </div>
+                
+            </div>
+        </div>
+    </nav>
+    
+    <section class="container position-relative" style="padding-top: 150px; padding-bottom: 80px; z-index: 2;">
+        
+        <div class="text-center mb-5 w-100">
+            <span class="brutal-tag mb-3 d-inline-block">İLETİŞİM</span>
+            <h1 class="display-2 fw-bolder mb-4 text-uppercase text-white" style="text-shadow: 0 0 15px rgba(255,255,255,0.3);">Bağlantı Kur.</h1>
+            
+            <p class="mx-auto fs-4 fw-light text-light opacity-75" style="max-width: 700px;">
+                Yeni bir proje fikrin mi var veya teknik bir konuda danışmak mı istiyorsun? <br>
+                <span style="color: var(--neon-cyan);">Aşağıdaki kanallardan benimle iletişime geç.</span>
+            </p>
+            
+            <div class="d-flex align-items-center justify-content-center gap-2 mt-4 fw-bolder fs-5 text-white">
+                <i class="bi bi-geo-alt-fill me-2" style="color: var(--neon-purple); text-shadow: 0 0 10px var(--neon-purple);"></i> GEBZE, KOCAELİ
+            </div>
+        </div>
+
+        <!-- Kartların 4'lü düzene oturması için col-md-6 col-lg-3 kullanıldı -->
+        <div class="row g-4 justify-content-center mx-auto" style="max-width: 1200px;">
+            
+            <div class="col-md-6 col-lg-3">
+                <div class="brutal-card h-100 p-5 d-flex flex-column align-items-center justify-content-center text-center" data-bs-toggle="modal" data-bs-target="#emailModal" style="cursor: pointer;">
+                    <i class="bi bi-envelope-fill display-1 mb-3" style="color: var(--neon-cyan); text-shadow: 0 0 15px var(--neon-cyan);"></i>
+                    <h3 class="fw-bolder text-uppercase mb-1 text-white">Direkt Mesaj</h3>
+                    <p class="fw-light fs-6 mb-0 border-top pt-2 mt-2 w-100 text-light opacity-75" style="border-color: var(--glass-border) !important;">Veri Gönderimi</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <a href="https://linkedin.com/in/bünyamin-karan-a95284372" target="_blank" class="text-decoration-none">
+                    <div class="brutal-card h-100 p-5 d-flex flex-column align-items-center justify-content-center text-center">
+                        <i class="bi bi-linkedin display-1 mb-3" style="color: #0077b5; text-shadow: 0 0 15px #0077b5;"></i>
+                        <h3 class="fw-bolder text-uppercase mb-1 text-white">LinkedIn</h3>
+                        <p class="fw-light fs-6 mb-0 border-top pt-2 mt-2 w-100 text-light opacity-75" style="border-color: var(--glass-border) !important;">Profesyonel Ağ</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <a href="https://github.com/bnymkrn" target="_blank" class="text-decoration-none">
+                    <div class="brutal-card h-100 p-5 d-flex flex-column align-items-center justify-content-center text-center">
+                        <i class="bi bi-github display-1 mb-3 text-white" style="text-shadow: 0 0 15px rgba(255,255,255,0.5);"></i>
+                        <h3 class="fw-bolder text-uppercase mb-1 text-white">GitHub</h3>
+                        <p class="fw-light fs-6 mb-0 border-top pt-2 mt-2 w-100 text-light opacity-75" style="border-color: var(--glass-border) !important;">Kaynak Kodlar</p>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Yeni Eklenen Instagram Kartı -->
+            <div class="col-md-6 col-lg-3">
+                <a href="https://instagram.com/karann.codes" target="_blank" class="text-decoration-none">
+                    <div class="brutal-card h-100 p-5 d-flex flex-column align-items-center justify-content-center text-center">
+                        <i class="bi bi-instagram display-1 mb-3" style="color: #E1306C; text-shadow: 0 0 15px rgba(225, 48, 108, 0.5);"></i>
+                        <h3 class="fw-bolder text-uppercase mb-1 text-white">Instagram</h3>
+                        <p class="fw-light fs-6 mb-0 border-top pt-2 mt-2 w-100 text-light opacity-75" style="border-color: var(--glass-border) !important;">Sosyal Medya</p>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Modal Form -->
+    <div class="modal fade" id="emailModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content brutal-modal">
+                <div class="modal-body p-0 position-relative">
+                    
+                    <button type="button" class="btn-close brutal-close position-absolute top-0 end-0 m-4 z-3" data-bs-dismiss="modal" aria-label="Kapat"></button>
+                    
+                    <div class="p-4 p-md-5 border-bottom" style="background: rgba(0,243,255,0.05); border-color: var(--glass-border) !important;">
+                        <h2 class="display-5 fw-bolder mb-0 text-uppercase" style="color: var(--neon-cyan); text-shadow: 0 0 10px rgba(0,243,255,0.3);">Güvenli İletişim Kanalı</h2>
+                    </div>
+                    
+                    <form id="contactForm" action="https://formspree.io/f/mlgzpelz" method="POST" class="p-4 p-md-5">
+                        
+                        <div class="row g-4 mb-4">
+                            <div class="col-sm-6">
+                                <label class="form-label fw-light fs-6 mb-2 text-uppercase text-light opacity-75">Sistem Kimliğiniz (Ad Soyad)</label>
+                                <input type="text" name="isim" class="form-control brutal-input" placeholder="Örn: Ali Yılmaz" required>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label fw-light fs-6 mb-2 text-uppercase text-light opacity-75">Ağ Adresiniz (E-posta)</label>
+                                <input type="email" name="email" class="form-control brutal-input" placeholder="mail@ornek.com" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-light fs-6 mb-2 text-uppercase text-light opacity-75">Bağlantı Nedeni</label>
+                            <select name="konu" class="form-select brutal-input" style="cursor: pointer;" required>
+                                <option value="" selected disabled>Protokol seçiniz...</option>
+                                <option value="Freelance İş" style="background: var(--bg-dark); color: white;">Freelance Proje / İş Teklifi</option>
+                                <option value="Tam Zamanlı" style="background: var(--bg-dark); color: white;">Tam Zamanlı İş / Mülakat Daveti</option>
+                                <option value="İşbirliği" style="background: var(--bg-dark); color: white;">Ortaklık / İşbirliği</option>
+                                <option value="Diğer" style="background: var(--bg-dark); color: white;">Diğer</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-5">
+                            <label class="form-label fw-light fs-6 mb-2 text-uppercase text-light opacity-75">Veri Paketi (Mesaj)</label>
+                            <textarea name="mesaj" class="form-control brutal-input" rows="5" placeholder="Projenizden veya fikrinizden bahsedin..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="brutal-btn-primary w-100 fs-4 py-3 mt-2">
+                            VERİYİ İLET <i class="bi bi-send-fill ms-2"></i>
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-glass mt-auto py-4 position-relative" style="z-index: 5;">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-4">
+                
+                <!-- Sol Kısım: Telif Hakkı -->
+                <span class="fs-6 fw-bold text-uppercase" style="color: rgba(255,255,255,0.6); letter-spacing: 1.5px;">
+                    © 2026 BÜNYAMİN KARAN.
+                </span>
+
+                <!-- Orta Kısım: CV İndirme Butonu (Footer'a özel biraz daha kompakt) -->
+                <a href="Bunyamin_Karan_Junior_Developer_CV.pdf" download="Bunyamin_Karan_Junior_Developer_CV.pdf" class="brutal-btn-primary text-decoration-none" style="padding: 8px 20px; font-size: 0.9rem;">
+                    <i class="bi bi-file-earmark-pdf-fill me-2"></i> CV'Mİ İNDİR
+                </a>
+
+                <!-- Sağ Kısım: Sosyal Medya İkonları -->
+                <div class="d-flex gap-4">
+                    <a href="https://linkedin.com/in/bünyamin-karan-a95284372" target="_blank" class="neon-social-link">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/bnymkrn" target="_blank" class="neon-social-link">
+                        <i class="bi bi-github"></i>
+                    </a>
+                    <a href="https://instagram.com/karann.codes" target="_blank" class="neon-social-link">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="portfolio.js"></script>
+    <script>
+        var form = document.getElementById("contactForm");
+        form.addEventListener("submit", function(event) {
+            event.preventDefault(); 
+            var data = new FormData(form);
+            var button = form.querySelector("button[type='submit']");
+            var originalText = button.innerHTML;
+            
+            button.innerHTML = "AĞA BAĞLANILIYOR... <i class='bi bi-cpu ms-2'></i>";
+            button.disabled = true; 
+            
+            fetch(form.action, { method: form.method, body: data, headers: { 'Accept': 'application/json' } })
+            .then(response => {
+                if (response.ok) {
+                    alert("HARİKA! Veri paketi başarıyla ulaştı.");
+                    form.reset(); 
+                    bootstrap.Modal.getInstance(document.getElementById('emailModal')).hide(); 
+                } else { alert("HATA: Bir sorun oluştu, lütfen tekrar dene."); }
+                button.innerHTML = originalText; button.disabled = false;
+            }).catch(error => {
+                alert("HATA: Ağ bağlantısı kurulamadı.");
+                button.innerHTML = originalText; button.disabled = false;
+            });
+        });
+    </script>
+</body>
+</html>
